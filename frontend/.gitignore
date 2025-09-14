@@ -1,0 +1,80 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Testing
+coverage/
+*.lcov
+
+# Production build
+build/
+dist/
+
+# Runtime data
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# IDE & editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Server specific
+uploads/
+.next/
+out/        
+.vercel/
+.cache/
+# Storybook
+storybook-static/   
+# SvelteKit
+.build/
+
+# Misc
+*.pem
+
+# Mac system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+# Ignore Eclipse settings and workspace stuff
+.classpath
+.project
+.settings/
+.metadata/
+bin/
+tmp/
+
+# Ignore Eclipse plugins
+eclipse/
+plugins/
+*.jar
